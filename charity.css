@@ -1,0 +1,282 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+.akash{
+    display: flex;
+    padding:10px 70px;
+    background-color:#73baa1;
+}
+.hand{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px 30px;
+    position: sticky;
+    bottom:400px;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    gap: 2rem;;
+}
+.kind{
+    width:128px;
+    height:130px;
+}
+.sect{
+    display: flex;
+    justify-content:space-between;
+    padding:20px 50px;
+}
+.chart{
+    
+    width:128px;
+    height:128px;
+    background-color:red;
+}
+.donate{
+    width:128px;
+    height:128px;
+}
+.school{
+    width:128px;
+    height:128px;
+}
+.dox{
+    background-color:lightblue;
+    padding:50px;
+    display: flex;
+    gap:1rem;
+    justify-content:center;
+}
+#pic{
+    border-radius:10px;
+    height:400px;
+    width:400px;
+}
+.hour,
+.mission,
+.num{
+    background-color:white;
+    border-radius:10px;
+    padding:20px;
+    display: flex;
+    flex-direction:column;
+    gap: 1rem;
+}
+
+
+.story{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.seed{
+    display: flex;
+    gap:1rem;
+}
+.num{
+    padding:20px 60px;
+}
+.mission{
+    padding:20px 30px;
+}
+.nice{
+    display: flex;
+    gap:2rem;
+    align-items: center;
+    justify-content: center;
+    padding:50px;
+}
+.chan{
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+}
+.impact{
+    background-color: paleturquoise;
+    display: flex;
+    justify-content: center;
+    padding:50px;
+}
+.make{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+.live{
+    display:flex;
+    align-items: center;
+    gap:6rem;
+}
+.come{
+    background-color: darkslategray;
+    padding:5px 10px;
+    border-radius:20px;
+}
+.now{
+    background-color: darkslategrey;
+    width:235px;
+    padding:10px;
+    border-bottom-left-radius:10px;
+    border-bottom-right-radius:10px;
+}
+.causes{
+    padding:50px;
+}
+.pupil{
+    border-top-left-radius:10px;
+    border-top-right-radius:10px;
+}
+.own{
+    background-color: darkslategrey;
+    width: 235px;
+    border-bottom-left-radius:10px;
+    border-bottom-right-radius:10px;
+    padding:10px;
+
+}
+.won{
+    background-color: darkslategray;
+    padding:10px;
+    width:235px;
+    border-bottom-left-radius:10px;
+    border-bottom-right-radius:10px;
+}
+.money{
+    border-top-left-radius:10px;
+    border-top-right-radius:10px;
+}
+.water{
+    border-top-left-radius:10px;
+    border-top-right-radius:10px;
+}
+.means{
+    display: flex;
+    gap:1rem;
+    justify-content: center;
+}
+#pace{
+    text-align: center;
+}
+.causes{
+    display: flex;
+    flex-direction: column;
+    gap:4rem;
+}
+footer{
+    background-color: darkslategray;
+    padding:50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:2rem;
+    
+
+}
+form{
+    background-color:white;
+    padding:30px;
+    width:450px;
+    border-radius:10px;
+}
+#name,
+#email,
+#username,
+#upload{
+    padding:10px;
+}
+.jack{
+    display: flex;
+    gap:1rem;
+}
+.doe{
+    display: flex;
+    gap:1rem;
+}
+.sub{
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+}
+#mit{
+    background-color: darkslategray;
+    padding:10px;
+    border-radius:50px;
+    text-align: center;
+    color:white;
+}
+#comment{
+    padding:10px;
+    width:389px;
+}
+#dolor,
+#ipsum{
+    color:white;
+}
+.about{
+    border-radius:50%;
+    width: 200px;
+    height:200px;
+}
+.final{
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+}
+.voluntary{
+    display: flex;
+    gap:5rem;
+}
+.prof{
+    display: flex;
+    gap:1rem;
+    align-items: center;
+}
+.home{
+    color: rgb(58, 151, 112);
+}
+.donate{
+    border:1.3px black solid;
+    border-radius:50px;
+    width:70px;
+    height:20px;
+    text-align: center;
+}
+.sect{
+    padding:70px;
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+}
+#tech{
+    text-align: center;
+}
+#check{
+    display: flex;
+    justify-content:space-between;
+    padding:;
+}
+#empty{
+    background-color: rgb(58, 151, 112);
+    width:150px;
+    height:80px;
+    position: absolute;
+    top:2182px;
+    left:0;
+    border-bottom-right-radius:1000px;
+    border-bottom-left-radius:1000px;
+}
+.sap{
+    color: rgb(179, 177, 177);
+    width:200px;
+    height:2px;
+}
+.color{
+    color: darkslategray;
+    width:100px;
+    height:2px;
+}
