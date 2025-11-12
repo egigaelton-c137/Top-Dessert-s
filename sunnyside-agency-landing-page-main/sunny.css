@@ -18,6 +18,7 @@ ul{
     display: flex;
     list-style-type:none;
     gap:1rem;
+    align-items: center;
 }
 h1{
    padding-top:50px;
@@ -142,14 +143,11 @@ footer{
 h1{
     padding-bottom:30px;
 }
-#arrow{
-    
-    
-}
 .con{
     background-color:white;
     padding:5px 10px;
     border-radius:20px;
+    
 }
 .mon{
     padding:2rem;
@@ -173,4 +171,7 @@ h1{
     border-radius:3px;
     position: absolute;
     top:927px;
+}
+@media screen and (max-width:500px) {
+    
 }
